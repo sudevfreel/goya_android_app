@@ -1,0 +1,31 @@
+export const COLORS = {
+  primary: '#E03633',
+  primaryDark: '#C92F2C',
+  primaryLight: '#FEF2F2',
+  accent: '#E03633',
+  accentOrange: '#F74900',
+  accentLight: '#FFEAE9',
+  secondary: '#1273EB',
+  secondaryLight: '#EAF0FF',
+  background: '#F4F7FF',
+  surface: '#FFFFFF',
+  text: '#1F2937',
+  textSecondary: '#4B5563',
+  textMuted: '#8B95A5',
+  border: '#E5E7EB',
+  onPrimaryMuted: '#FFE4E3',
+  success: '#16A34A',
+  successLight: '#DCFCE7',
+  warning: '#D97706',
+  warningLight: '#FEF3C7',
+  danger: '#DC2626',
+  dangerLight: '#FEE2E2',
+};
+
+export const SHADOW = {
+  shadowColor: '#101828',
+  shadowOffset: {width: 0, height: 4},
+  shadowOpacity: 0.08,
+  shadowRadius: 12,
+  elevation: 4,
+};
